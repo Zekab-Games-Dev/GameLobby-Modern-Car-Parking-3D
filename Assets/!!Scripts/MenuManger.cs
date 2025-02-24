@@ -708,7 +708,7 @@ using UnityEngine.SceneManagement;
         CustomAds.instance.stopAds();
         CustomAds.instance.callAds(MenuAds);
 
-            AdsManager.Instance.ShowInterstitial();
+          //  AdsManager.Instance.ShowInterstitial();
             }
             catch { }
         
@@ -2242,7 +2242,7 @@ using UnityEngine.SceneManagement;
     public void ShowAdsInter() 
     {
         try {
-            AdsManager.Instance.ShowInterstitial();
+           // AdsManager.Instance.ShowInterstitial();
            
         }
         catch { }
@@ -2251,7 +2251,7 @@ using UnityEngine.SceneManagement;
     {
         try {
             //AdsManager.Instance.ShowUnity();
-            AdsManager.Instance.ShowInterstitial();
+          //  AdsManager.Instance.ShowInterstitial();
         }
         catch { }
     }
@@ -2285,7 +2285,7 @@ using UnityEngine.SceneManagement;
         try { 
         ExitPanel.SetActive(true);
             //AdsManager.Instance.ShowUnity();
-            AdsManager.Instance.ShowInterstitial();
+           // AdsManager.Instance.ShowInterstitial();
         }
         catch { }
     }
@@ -2293,7 +2293,7 @@ using UnityEngine.SceneManagement;
     {
         try { 
         ExitPanel.SetActive(false);
-            AdsManager.Instance.ShowInterstitial();
+          //  AdsManager.Instance.ShowInterstitial();
         }
         catch { }
     }
@@ -2331,7 +2331,7 @@ using UnityEngine.SceneManagement;
     }
     public void ShowInterstitial()
     {
-        AdsManager.Instance.ShowInterstitial();
+      //  AdsManager.Instance.ShowInterstitial();
     }
 }
 

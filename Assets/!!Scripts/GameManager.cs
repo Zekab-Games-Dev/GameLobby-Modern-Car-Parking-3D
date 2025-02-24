@@ -174,7 +174,7 @@ public class GameManager : MonoBehaviour
         try { 
         Time.timeScale = 1;
             //AdsManager.Instance.ShowUnity();
-            AdsManager.Instance.ShowInterstitial();
+           // AdsManager.Instance.ShowInterstitial();
             SceneManager.LoadScene("MainMenu");
         if (!PlayerPrefs.HasKey("megapack")) 
         {
@@ -204,7 +204,7 @@ public class GameManager : MonoBehaviour
         catch { }
         try {
             //AdsManager.Instance.ShowUnity();
-            AdsManager.Instance.ShowInterstitial();
+           // AdsManager.Instance.ShowInterstitial();
         } catch { }
     }
     public void NextButtonClassic()

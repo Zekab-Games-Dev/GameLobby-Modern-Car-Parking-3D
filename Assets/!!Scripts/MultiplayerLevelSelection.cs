@@ -117,7 +117,7 @@ public class MultiplayerLevelSelection : MonoBehaviour         //Daniyal
         Time.timeScale = 1;
         SceneManager.LoadScene("MainMenu");
             //AdsManager.Instance.ShowUnity();
-            AdsManager.Instance.ShowInterstitial();
+           // AdsManager.Instance.ShowInterstitial();
         }
         catch { }
     }
