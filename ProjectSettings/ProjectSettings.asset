@@ -255,13 +255,13 @@ PlayerSettings:
   clonedFromGUID: 00000000000000000000000000000000
   templatePackageId: 
   templateDefaultScene: 
-  useCustomMainManifest: 1
+  useCustomMainManifest: 0
   useCustomLauncherManifest: 0
-  useCustomMainGradleTemplate: 1
+  useCustomMainGradleTemplate: 0
   useCustomLauncherGradleManifest: 0
   useCustomBaseGradleTemplate: 0
-  useCustomGradlePropertiesTemplate: 1
-  useCustomGradleSettingsTemplate: 1
+  useCustomGradlePropertiesTemplate: 0
+  useCustomGradleSettingsTemplate: 0
   useCustomProguardFile: 0
   AndroidTargetArchitectures: 3
   AndroidTargetDevices: 0
@@ -732,10 +732,10 @@ PlayerSettings:
     29: UNITY_POST_PROCESSING_STACK_V2
     4: CROSS_PLATFORM_INPUT;BCG_RCC;MOBILE_INPUT;BCG_ENTEREXIT;AdsManager;Firebase_Analytics
     7: CROSS_PLATFORM_INPUT;BCG_RCC;MOBILE_INPUT;UNITY_POST_PROCESSING_STACK_V2;BCG_ENTEREXIT;AdsManager;Firebase_Analytics
-    Android: AdsManager;Firebase_Analytics;BCG_RCC;BCG_ENTEREXIT
+    Android: AdsManager;BCG_RCC;BCG_ENTEREXIT;Firebase_Analytics
     Standalone: BCG_RCC;BCG_ENTEREXIT
     WebGL: BCG_RCC;BCG_ENTEREXIT
-    iPhone: AdsManager;Firebase_Analytics;BCG_RCC;BCG_ENTEREXIT
+    iPhone: AdsManager;BCG_RCC;BCG_ENTEREXIT;Firebase_Analytics
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:

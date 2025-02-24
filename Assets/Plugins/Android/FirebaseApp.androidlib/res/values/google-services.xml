@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources xmlns:tools="http://schemas.android.com/tools" tools:keep="@string/firebase_database_url,@string/gcm_defaultSenderId,@string/google_storage_bucket,@string/project_id,@string/google_api_key,@string/google_crash_reporting_api_key,@string/google_app_id,@string/default_web_client_id">
-  <string name="firebase_database_url" translatable="false">https://real-dinosaur-hunter-45c0f.firebaseio.com</string>
-  <string name="gcm_defaultSenderId" translatable="false">7262459610</string>
-  <string name="google_storage_bucket" translatable="false">real-dinosaur-hunter-45c0f.appspot.com</string>
-  <string name="project_id" translatable="false">real-dinosaur-hunter-45c0f</string>
-  <string name="google_api_key" translatable="false">AIzaSyBqbyRLwsAA2gV_ZRycxor3aKHjKNVkKUk</string>
-  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBqbyRLwsAA2gV_ZRycxor3aKHjKNVkKUk</string>
-  <string name="google_app_id" translatable="false">1:7262459610:android:d1da353c405c3ad7ccb7e3</string>
-  <string name="default_web_client_id" translatable="false">7262459610-9ag36jgjsma97c0tu3qo0ildi7qol7dm.apps.googleusercontent.com</string>
+  <string name="firebase_database_url" translatable="false">https://hard-car-parking.firebaseio.com</string>
+  <string name="gcm_defaultSenderId" translatable="false">464958913363</string>
+  <string name="google_storage_bucket" translatable="false">hard-car-parking.appspot.com</string>
+  <string name="project_id" translatable="false">hard-car-parking</string>
+  <string name="google_api_key" translatable="false">AIzaSyCAfzKQxbULznetb71c11JerSIGxGDLimo</string>
+  <string name="google_crash_reporting_api_key" translatable="false">AIzaSyCAfzKQxbULznetb71c11JerSIGxGDLimo</string>
+  <string name="google_app_id" translatable="false">1:464958913363:android:db57bc406bf8832e1bffa6</string>
+  <string name="default_web_client_id" translatable="false">464958913363-904v9hqhsnjpvv5q6r753sll7719um00.apps.googleusercontent.com</string>
 </resources>
