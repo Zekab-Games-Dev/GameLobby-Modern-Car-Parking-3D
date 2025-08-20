@@ -2331,7 +2331,10 @@ using UnityEngine.SceneManagement;
     }
     public void ShowInterstitial()
     {
-      //  AdsManager.Instance.ShowInterstitial();
+        if (AdsManager.Instance != null && AdsManager.Instance.isAdmobInterstitialReady())
+        {
+            AdsManager.Instance.ShowInterstitial();
+        }
     }
 }
 

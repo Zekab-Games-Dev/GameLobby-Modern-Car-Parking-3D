@@ -68,10 +68,9 @@ public class LevelSelection : MonoBehaviour
         catch { }
         try
         {
-            //AdsManager.Instance.ShowInterstitial();
-            if (!AdsManager.Instance.isAdsPurchased)
+            if (AdsManager.Instance != null && AdsManager.Instance.isAdmobInterstitialReady())
             {
-              //  AdsManager.Instance.ShowInterstitial();
+                AdsManager.Instance.ShowInterstitial();
             }
         }
         catch { }
