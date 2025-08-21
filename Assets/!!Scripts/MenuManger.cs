@@ -2336,5 +2336,52 @@ using UnityEngine.SceneManagement;
             AdsManager.Instance.ShowInterstitial();
         }
     }
+
+    #region IAP Buttons
+    public void PurchaseRemoveAds()
+    {
+        InAppPurchase.instance.Remove_Ads();
+    }
+    public void PurchaseFullGame()
+    {
+        InAppPurchase.instance.BuyFullGame();
+    }
+    public void PurchaseAllCars()
+    {
+        InAppPurchase.instance.BuyAllCars();
+    }
+    public void PurchaseGoldPack1()
+    {
+        InAppPurchase.instance.BuyGoldPack1();
+    }
+    public void PurchaseGoldPack2()
+    {
+        InAppPurchase.instance.BuyGoldPack2();
+    }
+    public void PurchaseGoldPack3()
+    {
+        InAppPurchase.instance.BuyGoldPack3();
+    }
+    public void PurchaseGoldPack4()
+    {
+        InAppPurchase.instance.BuyGoldPack4();
+    }
+    public void PurchaseCashPack1()
+    {
+        InAppPurchase.instance.BuyCashPack1();
+    }
+    public void PurchaseCashPack2()
+    {
+        InAppPurchase.instance.BuyCashPack2();
+    }
+    public void PurchaseCashPack3()
+    {
+        InAppPurchase.instance.BuyCashPack3();
+    }
+    public void PurchaseCashPack4()
+    {
+        InAppPurchase.instance.BuyCashPack4();
+    }
+    #endregion
 }
 

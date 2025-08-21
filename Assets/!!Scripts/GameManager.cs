@@ -656,4 +656,18 @@ public class GameManager : MonoBehaviour
         }
         catch { }
     }
+    #region IAP Buttons
+    public void PurchaseAllCars()
+    {
+        InAppPurchase.instance.BuyAllCars();
+    }
+    public void PurchaseAllLevels()
+    {
+        InAppPurchase.instance.BuyAllLevels();
+    }
+    public void PurchaseFullGame()
+    {
+        InAppPurchase.instance.BuyFullGame();
+    }
+    #endregion
 }

@@ -281,7 +281,20 @@ public class LevelSelection : MonoBehaviour
         catch { }
 
     }
-   
+    #region IAP Buttons
+    public void PurchaseAllLevels()
+    {
+        InAppPurchase.instance.BuyAllLevels();
+    }
+    public void PurchaseAllClassicLevels()
+    {
+        InAppPurchase.instance.BuyAllClassicLevels();
+    }
+    public void PurchaseAllModernLevels()
+    {
+        InAppPurchase.instance.BuyAllModernLevels();
+    }
+    #endregion
 }
 [System.Serializable]
 public class StageInfo
