@@ -4,6 +4,7 @@ using UnityEngine;
 using GoogleMobileAds;
 using GoogleMobileAds.Api;
 using System;
+using UnityEngine.Advertisements;
 using UnityEngine.SceneManagement;
 #if UNITY_EDITOR
 using UnityEditor;
@@ -11,7 +12,7 @@ using UnityEditor;
 
 public enum RewardAdType { Coins, color, decal, rim, SkipLevel, doublecash };
 
-public class AdsManager : MonoBehaviour
+public class AdsManager : MonoBehaviour, IUnityAdsInitializationListener, IUnityAdsLoadListener, IUnityAdsShowListener
 {
     public static AdsManager Instance;
     public bool isAdsPurchased;
@@ -55,6 +56,15 @@ public class AdsManager : MonoBehaviour
 
     public bool isTopBanner, IsBottomBanner, isTopSmartBanner, isBottomSmartBanner, isTopRightBanner, isTopLeftBanner, isBottomRightBanner, isBottomLeftBanner, isTopRightCubeBanner, isTopLeftCubeBanner, isBottomRightCubeBanner, isBottomLeftCubeBanner, isLargeLandscapeTopBanner, isLargeLandscapeBottomBanner, isLargePortraitTopBanner, isLargePortraitBottomBanner, isTopAdaptiveBanner, isBottomAdaptiveBanner;
 
+    [Space(40)]
+    [Header("Unity Ads Plugin")]
+    public string unity_Android_ID;
+    public string unity_IOS_ID;
+    string unityGameID;
+    private string RewardedVideoID, UnityinterstitialID;
+    [Space(10)]
+    public bool IsUnityRewarded, IsUnityInterstitial;
+
     [Space(30)]
     [Header("Low Memory Threshold")]
     public bool isMemoryThreshold;
@@ -85,6 +95,19 @@ public class AdsManager : MonoBehaviour
         GetDeviceExclusion(currentModel);
 
         Debug.Log("<color=green>" + currentModel + " is Excluded: " + deviceExcluded + "</color>");
+#if UNITY_ANDROID
+        unityGameID = unity_Android_ID;
+        RewardedVideoID = "Rewarded_Android";
+        UnityinterstitialID = "Interstitial_Android";
+#elif UNITY_IOS
+        unityGameID = unity_IOS_ID;
+        RewardedVideoID = "Rewarded_iOS";
+        UnityinterstitialID = "Interstitial_iOS";
+#else
+        unityGameID = unity_Android_ID;
+        RewardedVideoID = "Rewarded_Android";
+        UnityinterstitialID = "Interstitial_Android";
+#endif
     }
 
     // Start is called before the first frame update
@@ -105,7 +128,7 @@ public class AdsManager : MonoBehaviour
             rewardedId = "ca-app-pub-3940256099942544/5224354917";
             rewardedInterstitialId = "ca-app-pub-3940256099942544/5354046379";
         }
-
+        InitializeUnityAds();
         InitializeAdmobAds();
 #if unity_release
         ANRHandlerThreadStart();
@@ -1038,6 +1061,7 @@ public class AdsManager : MonoBehaviour
         }
         else
         {
+            ShowUnityRewardedVideoAd();
             InitializeAdmobAds();
         }
     }
@@ -1064,6 +1088,7 @@ public class AdsManager : MonoBehaviour
         }
         else
         {
+            ShowUnityRewardedVideoAd();
             InitializeAdmobAds();
         }
     }
@@ -1167,9 +1192,145 @@ public class AdsManager : MonoBehaviour
         }
         else
         {
+            ShowUnityRewardedVideoAd();
             InitializeAdmobAds();
         }
     }
+
+    #endregion
+
+    #region UnityAds
+
+    public void InitializeUnityAds()
+    {
+        if (isAdsPurchased)
+            return;
+#if UNITY_EDITOR
+        print("UnityAds Initialization");
+#endif
+        Advertisement.Initialize(unityGameID, isTestMode, this);
+    }
+
+    public bool IsVideoReady()
+    {
+        if (IsUnityInterstitial)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
+
+    public bool IsRewardedVideoReady()
+    {
+        if (IsUnityRewarded)
+        {
+            return true;
+        }
+        else
+        {
+            return false;
+        }
+    }
+
+    public void ShowUnityVideoAd()
+    {
+
+        if (isAdsPurchased)
+            return;
+
+        adShowing = true;
+        Advertisement.Show(UnityinterstitialID, this);
+    }
+
+    public void ShowUnityRewardedVideoAd()
+    {
+#if UNITY_EDITOR
+        Debug.Log($"MUSTAFA");
+#endif
+
+        adShowing = true;
+        Advertisement.Show(RewardedVideoID, this);
+    }
+
+    public void ShowUnityRewardedVideoAdWithName(string adname)
+    {
+#if UNITY_EDITOR
+        Debug.Log($"MUSTAFA");
+#endif
+
+        adShowing = true;
+        rewardedAdName = adname;
+        Advertisement.Show(RewardedVideoID, this);
+    }
+
+    public void OnUnityAdsAdLoaded(string placementId)
+    {
+#if UNITY_EDITOR
+        Debug.Log($"KAMAL: {placementId}");
+#endif
+        if (placementId == RewardedVideoID)
+        {
+            IsUnityRewarded = true;
+#if UNITY_EDITOR
+            Debug.Log("KAMAL 2");
+#endif
+        }
+        else if (placementId == UnityinterstitialID)
+            IsUnityInterstitial = true;
+    }
+    public void OnUnityAdsFailedToLoad(string placementId, UnityAdsLoadError error, string message)
+    {
+    }
+
+    public void OnUnityAdsShowFailure(string placementId, UnityAdsShowError error, string message)
+    {
+    }
+
+    public void OnUnityAdsShowStart(string placementId)
+    {
+    }
+    public void OnUnityAdsShowClick(string placementId)
+    {
+    }
+
+    public void OnUnityAdsShowComplete(string placementId, UnityAdsShowCompletionState showCompletionState)
+    {
+        Time.timeScale = 1;
+        if (placementId == RewardedVideoID)
+        {
+            if (showCompletionState.Equals(UnityAdsShowCompletionState.COMPLETED))
+            {
+                try
+                {
+                    Time.timeScale = 1;
+                    StartCoroutine(GetReward());
+                }
+                catch { }
+            }
+            // IsUnityRewarded = false;
+            // Advertisement.Load(RewardedVideoID, this);
+        }
+        else if (placementId == UnityinterstitialID)
+        {
+            //IsUnityInterstitial = false;
+            // Advertisement.Load(UnityinterstitialID, this);
+        }
+    }
+
+
+    public void OnInitializationComplete()
+    {
+        Advertisement.Load(UnityinterstitialID, this);
+        Advertisement.Load(RewardedVideoID, this);
+    }
+
+    public void OnInitializationFailed(UnityAdsInitializationError error, string message)
+    {
+    }
+
 
     #endregion
 
@@ -1494,6 +1655,37 @@ public class AdsManager : MonoBehaviour
         }
     }
 #endif
+    #endregion
+    #region Calling BothAds
+    static int ads;
+    public void ShowBothInterstitial()
+    {
+        if (ads == 0)
+        {
+            if (isAdmobInterstitialReady())
+                ShowInterstitial();
+            else
+                ShowUnityVideoAd();
+            ads = 1;
+        }
+        else if (ads == 1)
+        {
+            if (isAdmobInterstitialReady())
+                ShowInterstitial();
+            else
+                ShowUnityVideoAd();
+            ads = 2;
+        }
+        else if (ads == 2)
+        {
+            if (IsUnityInterstitial)
+                ShowUnityVideoAd();
+            else if (isAdmobInterstitialReady())
+                ShowInterstitial();
+            ads = 0;
+        }
+    }
+
     #endregion
 
     #region CustomCode

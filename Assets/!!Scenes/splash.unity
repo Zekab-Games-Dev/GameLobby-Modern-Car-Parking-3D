@@ -5872,6 +5872,16 @@ PrefabInstance:
       propertyPath: isTestMode
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1829925136933791530, guid: b674b96b455d80847a6bc215ca47d93f,
+        type: 3}
+      propertyPath: unity_IOS_ID
+      value: 5964087
+      objectReference: {fileID: 0}
+    - target: {fileID: 1829925136933791530, guid: b674b96b455d80847a6bc215ca47d93f,
+        type: 3}
+      propertyPath: unity_Android_ID
+      value: 5964086
+      objectReference: {fileID: 0}
     - target: {fileID: 2182436216633136333, guid: b674b96b455d80847a6bc215ca47d93f,
         type: 3}
       propertyPath: m_Name

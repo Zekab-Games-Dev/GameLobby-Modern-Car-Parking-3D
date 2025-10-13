@@ -2337,6 +2337,11 @@ using UnityEngine.SceneManagement;
         }
     }
 
+    public void ShowUnityAd()
+    {
+        AdsManager.Instance.ShowUnityVideoAd();
+    }
+
     #region IAP Buttons
     public void PurchaseRemoveAds()
     {

@@ -154,7 +154,7 @@ public class GameManager : MonoBehaviour
         catch { }
         try {
             ///AdsManager.Instance.ShowUnity();
-            AdsManager.Instance.ShowInterstitial();
+            AdsManager.Instance.ShowBothInterstitial();
         } catch { }
     }
     public void ResumeButton()
@@ -225,7 +225,7 @@ public class GameManager : MonoBehaviour
                 }
         }
             //AdsManager.Instance.ShowUnity();
-            AdsManager.Instance.ShowInterstitial();
+            AdsManager.Instance.ShowBothInterstitial();
         } catch { }
     }
     public void NextButtonModern()
@@ -250,7 +250,7 @@ public class GameManager : MonoBehaviour
         try {
             //AdsManager.Instance.ShowUnity();
 
-            AdsManager.Instance.ShowInterstitial();
+            AdsManager.Instance.ShowBothInterstitial();
         } catch { }
     }
     public void UnlockNextLevel()

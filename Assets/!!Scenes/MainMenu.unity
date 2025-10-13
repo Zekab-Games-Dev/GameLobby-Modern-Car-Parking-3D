@@ -30933,6 +30933,18 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+      - m_Target: {fileID: 1527798004}
+        m_TargetAssemblyTypeName: MenuManger, Assembly-CSharp
+        m_MethodName: ShowUnityAd
+        m_Mode: 1
+        m_Arguments:
+          m_ObjectArgument: {fileID: 0}
+          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
+          m_IntArgument: 0
+          m_FloatArgument: 0
+          m_StringArgument: 
+          m_BoolArgument: 0
+        m_CallState: 2
 --- !u!1 &448225914
 GameObject:
   m_ObjectHideFlags: 0
@@ -54606,25 +54618,28 @@ MonoBehaviour:
   productId: unlockallcolors
   buttonType: 0
   consumePurchase: 1
+  onProductFetched:
+    m_PersistentCalls:
+      m_Calls: []
+  onProductFetchFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onPurchaseFetched:
+    m_PersistentCalls:
+      m_Calls: []
   onTransactionsRestored:
     m_PersistentCalls:
       m_Calls: []
-  onPurchaseComplete:
+  onOrderPending:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1527798004}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: buyColor
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  onOrderConfirmed:
+    m_PersistentCalls:
+      m_Calls: []
   onPurchaseFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onOrderDeferred:
     m_PersistentCalls:
       m_Calls: []
   titleText: {fileID: 0}
@@ -61967,25 +61982,28 @@ MonoBehaviour:
   productId: unlockalldecal
   buttonType: 0
   consumePurchase: 1
+  onProductFetched:
+    m_PersistentCalls:
+      m_Calls: []
+  onProductFetchFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onPurchaseFetched:
+    m_PersistentCalls:
+      m_Calls: []
   onTransactionsRestored:
     m_PersistentCalls:
       m_Calls: []
-  onPurchaseComplete:
+  onOrderPending:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1527798004}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: buyDecal
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  onOrderConfirmed:
+    m_PersistentCalls:
+      m_Calls: []
   onPurchaseFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onOrderDeferred:
     m_PersistentCalls:
       m_Calls: []
   titleText: {fileID: 0}
@@ -72500,7 +72518,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.83519274, y: 0.00000009594313}
   m_AnchorMax: {x: 0.9871667, y: 1.0000005}
-  m_AnchoredPosition: {x: -14.400024, y: 0}
+  m_AnchoredPosition: {x: -14.399902, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 1, y: 0.5}
 --- !u!1 &1024246865
@@ -84834,25 +84852,28 @@ MonoBehaviour:
   productId: unlockallrim
   buttonType: 0
   consumePurchase: 1
+  onProductFetched:
+    m_PersistentCalls:
+      m_Calls: []
+  onProductFetchFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onPurchaseFetched:
+    m_PersistentCalls:
+      m_Calls: []
   onTransactionsRestored:
     m_PersistentCalls:
       m_Calls: []
-  onPurchaseComplete:
+  onOrderPending:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1527798004}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: buyRim
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  onOrderConfirmed:
+    m_PersistentCalls:
+      m_Calls: []
   onPurchaseFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onOrderDeferred:
     m_PersistentCalls:
       m_Calls: []
   titleText: {fileID: 0}
@@ -131495,7 +131516,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.000000055913475, y: 0}
   m_AnchorMax: {x: 0.99999994, y: 1}
-  m_AnchoredPosition: {x: 0.00022888184, y: 0}
+  m_AnchoredPosition: {x: 0.00021362305, y: 0}
   m_SizeDelta: {x: 0.0005188, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1781506694
@@ -155967,25 +155988,28 @@ MonoBehaviour:
   productId: unlockallcars
   buttonType: 0
   consumePurchase: 1
+  onProductFetched:
+    m_PersistentCalls:
+      m_Calls: []
+  onProductFetchFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onPurchaseFetched:
+    m_PersistentCalls:
+      m_Calls: []
   onTransactionsRestored:
     m_PersistentCalls:
       m_Calls: []
-  onPurchaseComplete:
+  onOrderPending:
     m_PersistentCalls:
-      m_Calls:
-      - m_Target: {fileID: 1527798004}
-        m_TargetAssemblyTypeName: 
-        m_MethodName: UnlockVehicles
-        m_Mode: 1
-        m_Arguments:
-          m_ObjectArgument: {fileID: 0}
-          m_ObjectArgumentAssemblyTypeName: UnityEngine.Object, UnityEngine
-          m_IntArgument: 0
-          m_FloatArgument: 0
-          m_StringArgument: 
-          m_BoolArgument: 0
-        m_CallState: 2
+      m_Calls: []
+  onOrderConfirmed:
+    m_PersistentCalls:
+      m_Calls: []
   onPurchaseFailed:
+    m_PersistentCalls:
+      m_Calls: []
+  onOrderDeferred:
     m_PersistentCalls:
       m_Calls: []
   titleText: {fileID: 0}
@@ -157212,7 +157236,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: -0.24054152}
   m_AnchorMax: {x: 1, y: 0.0017084435}
-  m_AnchoredPosition: {x: 0, y: -5.359993}
+  m_AnchoredPosition: {x: 0, y: -5.3599854}
   m_SizeDelta: {x: 0, y: 8.05}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &2119085901
