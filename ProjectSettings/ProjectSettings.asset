@@ -737,10 +737,10 @@ PlayerSettings:
     29: UNITY_POST_PROCESSING_STACK_V2
     4: CROSS_PLATFORM_INPUT;BCG_RCC;MOBILE_INPUT;BCG_ENTEREXIT;AdsManager;Firebase_Analytics
     7: CROSS_PLATFORM_INPUT;BCG_RCC;MOBILE_INPUT;UNITY_POST_PROCESSING_STACK_V2;BCG_ENTEREXIT;AdsManager;Firebase_Analytics
-    Android: AdsManager;BCG_RCC;BCG_ENTEREXIT;Firebase_Analytics
+    Android: BCG_RCC;BCG_ENTEREXIT;AdsManager;Firebase_Analytics
     Standalone: BCG_RCC;BCG_ENTEREXIT
     WebGL: BCG_RCC;BCG_ENTEREXIT
-    iPhone: AdsManager;BCG_RCC;BCG_ENTEREXIT;Firebase_Analytics
+    iPhone: BCG_RCC;BCG_ENTEREXIT;AdsManager;Firebase_Analytics
   additionalCompilerArguments: {}
   platformArchitecture: {}
   scriptingBackend:
